@@ -5,7 +5,7 @@ you actually read. You pick the channels; a userbot collects their posts; a
 transparent, inspectable scoring formula (not an opaque ML model) ranks them
 into one continuous feed, rendered as a Telegram Mini App. No ads, no
 algorithm you can't read the source of, and it runs for $0 on hardware as
-small as a Raspberry Pi. 📱
+small as a Raspberry Pi.
 
 ## Screenshots
 
